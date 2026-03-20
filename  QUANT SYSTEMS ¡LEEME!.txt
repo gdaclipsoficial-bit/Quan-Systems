@@ -1,0 +1,33 @@
+===========================================================
+        DANIEL AI: QUANT SYSTEMS - V1.0 (PREMIUM)
+===========================================================
+
+¡Gracias por adquirir la tecnología de Daniel Quant Systems!
+Estás utilizando un motor de IA (Random Forest) que combina 
+análisis técnico con sentimiento de noticias global.
+
+--- ARCHIVOS INCLUIDOS ---
+1. DanielAI_Trader.exe (Motor principal del Bot)
+2. trading_data.db (Base de Datos con memoria histórica)
+   *IMPORTANTE: No borres ni muevas este archivo. Es el 
+    cerebro del bot y contiene su experiencia previa.*
+
+--- INSTRUCCIONES DE USO ---
+1. Descomprime todos los archivos en una sola carpeta.
+2. Ejecuta 'DanielAI_Trader.exe'.
+3. Selecciona el activo a analizar (BTC, ETH, SOL).
+4. El bot realizará el análisis y te dará el resultado 
+   (COMPRAR/VENDER) en 15 minutos o menos.
+
+--- AUDITORÍA ---
+El bot rinde cuentas. Cada vez que lo abras, verás un recuadro 
+de auditoría que te dirá si la predicción anterior fue un 
+ACIERTO o un FALLO basado en el precio real del mercado.
+
+--- DESCARGO DE RESPONSABILIDAD (DISCLAIMER) ---
+El trading de criptomonedas implica un riesgo significativo. 
+Este software es una herramienta de análisis basada en 
+probabilidades estadísticas e IA. Daniel Quant Systems no se 
+hace responsable por pérdidas financieras. Invierte con 
+responsabilidad.
+===========================================================
