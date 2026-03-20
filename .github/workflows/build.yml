@@ -1,12 +1,13 @@
+
 name: Build Daniel AI Windows EXE
 on: [push]
 jobs:
   build:
     runs-on: windows-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
         python-version: '3.11'
     - name: Install dependencies
@@ -14,9 +15,9 @@ jobs:
         pip install yfinance pandas scikit-learn colorama feedparser vaderSentiment pyinstaller
     - name: Build EXE
       run: |
-        pyinstaller --onefile --console --add-data "trading_data.db;." --add-data "modelo_btc.pkl;." --add-data "QUANT SYSTEMS ¡LEEME!.txt;." --name "DanielAI_Premium" backtesting_ia.py
+        pyinstaller --onefile --console --add-data "trading_data.db;." --add-data "modelo_btc.pkl;." --name "DanielAI_Premium" backtesting_ia.py
     - name: Upload result
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: DanielAI-Executable
         path: dist/DanielAI_Premium.exe
